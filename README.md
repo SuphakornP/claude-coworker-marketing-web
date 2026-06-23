@@ -22,6 +22,7 @@ No build step is required. The page uses local assets plus web fonts from Google
 - `styles.css` - visual system and responsive layout
 - `script.js` - navigation, reveal, progress, and fullscreen behavior
 - `speaker-notes.md` - talk track for each scene
+- `sources.md` - official source anchors for the Claude/Cowork/Projects/Skills claims
 - `assets/hero-coworker.png` - generated hero image copied into the project
 
 ## Source

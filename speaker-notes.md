@@ -13,6 +13,7 @@ Marketing รู้จัก chatbot แล้ว
 → Claude ช่วยทำ first draft ของความคิด
 → Claude Cowork คือการมอบหมาย outcome เป็นก้อน
 → Claude Code mindset ทำให้เราเห็นอนาคตของ workflow
+→ Official source-backed anchor: Cowork, Projects, Skills/MCP
 → Demo จะทำให้ภาพนี้จับต้องได้
 → Human judgment ยังเป็นหัวใจ
 → Handoff ไป speaker ถัดไปเพื่อ demo Claude, prompt engineering, Projects, และสิ่งที่ควรรู้ก่อนใช้จริง
@@ -177,11 +178,41 @@ Key line:
 
 Transition to slide 8:
 
-"เพื่อให้ทั้งหมดนี้ไม่ใช่แค่ concept เราจะย่อมันให้เห็นเป็น demo idea หนึ่งชื่อ Launch Campaign Assistant"
+"ก่อนจะไป demo ผมอยากยึดเรื่องนี้กับ source ที่เชื่อถือได้สักนิด เพื่อให้ทุกคนเห็นว่านี่ไม่ใช่แค่คำสวย ๆ แต่เป็นทิศทางจริงของเครื่องมือ"
 
 ---
 
-## 8. Demo — Launch Campaign Assistant
+## 8. Source-backed confidence
+
+Goal: เสริมความน่าเชื่อถือก่อนเข้า demo โดยไม่ทำให้จังหวะเล่ากลายเป็น technical lecture
+
+Talk track:
+
+"สิ่งที่เราเล่ามาทั้งหมดมีฐานจากทิศทาง product จริงของ Anthropic ไม่ใช่แค่การตีความของเราเอง"
+
+"หนึ่ง Claude Cowork ถูกวางเป็นเครื่องมือที่เริ่มจาก goal หรือ outcome ไม่ใช่ prompt ทีละข้อ และเหมาะกับงาน knowledge work หลาย step เช่น synthesis, document preparation และงานที่ต้องรวม source หลายอัน"
+
+"สอง Claude Projects ช่วยแก้ปัญหา cold start เพราะเราสามารถใส่ internal knowledge เช่น brief, guideline, reference, past work และ custom instructions เพื่อให้ Claude ตอบจากบริบทของทีมมากขึ้น"
+
+"สาม Claude Code Skills และ MCP ทำให้เราเห็นภาพว่า workflow ที่เราทำซ้ำ ๆ สามารถกลายเป็น playbook หรือเชื่อมกับระบบจริงได้ ไม่ใช่ต้อง paste prompt ใหม่ทุกครั้ง"
+
+Key line:
+
+"เพราะฉะนั้น demo ถัดไปไม่ใช่แค่การลองถาม AI แต่คือการดูว่า ถ้าเราจัด goal, context และ review loop ดีขึ้น Claude จะช่วยงานแบบ coworker ได้อย่างไร"
+
+Source anchors:
+
+1. Anthropic Claude Cowork product page: Cowork handles autonomous tasks from a goal, works with local files/applications, and is built for multi-step knowledge work.
+2. Anthropic Projects announcement: Projects ground Claude's outputs in internal knowledge such as style guides, codebases, interviews, or past work.
+3. Claude Code Skills documentation: Skills capture repeated instructions, checklists, and multi-step procedures; Claude Code extensibility also includes MCP for context/tool connections.
+
+Transition to slide 9:
+
+"ตอนนี้เรามีทั้ง pain, mental model และ proof แล้ว ต่อไปคือทำให้เห็นภาพผ่าน demo idea ที่ชื่อ Launch Campaign Assistant"
+
+---
+
+## 9. Demo — Launch Campaign Assistant
 
 Goal: เตรียมเวทีให้ demo ถัดไปดูมีเหตุผล ไม่ใช่เปิด tool แบบลอย ๆ
 
@@ -197,13 +228,13 @@ Demo framing:
 
 "เราจะดูว่า Claude ช่วยสรุป brief ได้อย่างไร หา emotional insight ได้อย่างไร เสนอ direction หลายแบบได้อย่างไร และช่วยเตือน risk ที่อาจทำให้งานดู generic ได้อย่างไร"
 
-Transition to slide 9:
+Transition to slide 10:
 
 "ก่อนส่งต่อไป demo ผมอยากปิดด้วยจุดสำคัญที่สุด คือ AI ไม่ได้ทำให้มนุษย์หมดความหมาย ตรงกันข้าม มันทำให้เวลาของมนุษย์ควรถูกใช้กับเรื่องที่มีค่าขึ้น"
 
 ---
 
-## 9. Human Still Matters
+## 10. Human Still Matters
 
 Goal: ปิดให้คนไม่รู้สึกว่า AI จะมาแทนงาน และเตรียม handoff ไป speaker ถัดไป
 
